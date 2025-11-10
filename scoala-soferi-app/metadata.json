@@ -1,0 +1,5 @@
+{
+  "name": "Driving School Instructor Dashboard",
+  "description": "A web application for driving instructors to manage students, track their progress, and communicate effectively. This dashboard is part of a larger system for driving schools.",
+  "requestFramePermissions": []
+}
